@@ -1,5 +1,5 @@
 diffusers==0.27.2
-transformers==4.36.2
+transformers==4.52.1
 opencv-python
 safetensors
 pillow==10.2.0
